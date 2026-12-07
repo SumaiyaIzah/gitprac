@@ -1,1 +1,2 @@
 a new file created in git hub repo
+added the second sentence to the file
